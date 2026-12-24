@@ -6,7 +6,11 @@
 
 Saatte 7200 şişe hedefiyle tasarlanmış, sürekli döner bir makina. 24 dolum istasyonu ve 8 kapatma başlığı var. Bütün imalat parçaları ve montajlar SolidWorks 2024 dosyası olarak bu depoda. **Deneme tasarımıdır, imalata hazır değildir** ([ayrıntı](#not)).
 
-[Yolculuk](#şişenin-yolculuğu) · [Özellikler](#özellikler) · [Gruplar](#gruplar) · [Patlatılmış görünüş](#patlatılmış-görünüş) · [Denetim](#bağımsız-denetim-ne-buldu) · [Dosyalar](#dosyalar) · [Nasıl açılır](#nasıl-açılır) · [Nasıl yapıldı](#nasıl-yapıldı)
+[Nasıl yapıldı](#nasıl-yapıldı) · [Yolculuk](#şişenin-yolculuğu) · [Özellikler](#özellikler) · [Gruplar](#gruplar) · [Patlatılmış görünüş](#patlatılmış-görünüş) · [Denetim](#bağımsız-denetim-ne-buldu) · [Dosyalar](#dosyalar) · [Nasıl açılır](#nasıl-açılır)
+
+## Nasıl yapıldı?
+
+3B modelleri yapay zekâ asistanı Claude, SolidWorks'ün programlama arayüzü (COM API) üzerinden betiklerle yaptı. İstekleri ve ana kararları ben verdim. Görseller aynı modelden Blender'da üretildi. Animasyonda ve yakın çekimlerde, içi görünsün diye koruma kabini, kapak besleyicisi ve kapatma karuselinin üst kapağı gizlendi. Renkler temsilidir; şişe ve kapaklar yalnız görsellerde var.
 
 ## Şişenin yolculuğu
 
@@ -129,10 +133,6 @@ Parçalar iç içe girmediği için bu hataları çakışma taraması göstermez
 2. SolidWorks 2024 ya da daha yeni bir sürümle `cizimler/00 - Ana Montaj/261224-008 Dolum ve Kapatma Makinası.SLDASM` dosyasını açın.
 
 Ana montajın iki konfigürasyonu var: `Çalışma` sabittir. `Serbest` konumunda karuseller, yıldızlar ve helezon elle döndürülebilir; birbirlerini çevirmezler.
-
-## Nasıl yapıldı?
-
-3B modelleri yapay zekâ asistanı Claude, SolidWorks'ün programlama arayüzü (COM API) üzerinden betiklerle yaptı. İstekleri ve ana kararları ben verdim. Görseller aynı modelden Blender'da üretildi. Animasyonda ve yakın çekimlerde, içi görünsün diye koruma kabini, kapak besleyicisi ve kapatma karuselinin üst kapağı gizlendi. Renkler temsilidir; şişe ve kapaklar yalnız görsellerde var.
 
 ## Not
 
