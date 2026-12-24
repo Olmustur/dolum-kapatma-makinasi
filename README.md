@@ -1,4 +1,6 @@
-# Döner tablalı şişe dolum ve kapak kapatma makinası
+# Claude AI ve SolidWorks ile Makina Tasarımı
+
+**Yapay zekâ (AI) ile tasarlanmış döner tablalı şişe dolum ve kapak kapatma makinası**
 
 Saatte 7200 şişe hedefiyle tasarlanmış, sürekli döner bir dolum ve kapak kapatma makinası. 24 dolum istasyonu ve 8 kapatma başlığı var. Bütün imalat parçaları ve montajlar SolidWorks 2024 dosyası olarak bu depoda.
 
